@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Node / JS-TS
+node_modules/
+dist/
+.env
+
+# Editor / OS
+.vscode/
+.DS_Store
+*.log
+
+# Docker
+*.pid
